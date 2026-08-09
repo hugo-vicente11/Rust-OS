@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-
+bootloader = "0.9"
 
 # the profile used for `cargo build`
 [profile.dev]
@@ -15,6 +15,6 @@ panic = "abort" # disable stack unwinding on panic
 panic = "abort" # disable stack unwinding on panic
 
 [[bin]]
-name = "blog_os"
+name = "rust_os"
 test = false
 bench = false
